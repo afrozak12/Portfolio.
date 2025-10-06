@@ -1,0 +1,107 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afroza Khatun Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body class="bg-gradient-to-b from-green-50 to-emerald-100 text-gray-800 font-sans">
+
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 left-0 w-full bg-white shadow z-50">
+    <div class="max-w-5xl mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-lg font-bold text-emerald-700">Afroza Khatun</h1>
+      <ul class="flex gap-6 text-gray-700">
+        <li><a href="#home" class="hover:text-emerald-600">Home</a></li>
+        <li><a href="#about" class="hover:text-emerald-600">About</a></li>
+        <li><a href="#skills" class="hover:text-emerald-600">Skills</a></li>
+        <li><a href="#projects" class="hover:text-emerald-600">Projects</a></li>
+        <li><a href="#contact" class="hover:text-emerald-600">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- Home -->
+  <section id="home" class="text-center py-20 mt-16">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=200&q=80" alt="Afroza Khatun profile" class="w-32 h-32 rounded-full mx-auto shadow-md border-4 border-emerald-400 object-cover"/>
+    <h1 class="text-4xl font-bold text-emerald-700 mt-4">Mst. Afroza Khatun</h1>
+    <p class="text-lg mt-2">Student of Environmental Science and Geography</p>
+    <a href="mailto:afrozak716@gmail.com" class="text-emerald-600 underline mt-2 block">afrozak716@gmail.com</a>
+  </section>
+
+
+  <!-- About Me -->
+  <section id="about" class="max-w-3xl mx-auto bg-white shadow-lg rounded-2xl p-8 mb-10">
+    <h2 class="text-2xl font-semibold text-emerald-700 mb-4">About Me</h2>
+    <p class="leading-relaxed text-gray-700">
+      I’m <strong>Mst. Afroza Khatun</strong>, a passionate student from the <strong>Department of Environmental Science and Geography</strong>. 
+      I have a strong interest in environmental research, data analysis, and sustainable development. 
+      My studies focus on understanding the relationship between people and the environment and finding practical ways to solve real-world environmental issues.
+    </p>
+    <p class="leading-relaxed text-gray-700 mt-3">
+      I am skilled in using digital and analytical tools such as <strong>ArcGIS</strong>, <strong>SPSS</strong>, <strong>MS Word</strong>, <strong>PowerPoint</strong>, and <strong>Excel</strong> to collect, analyze, and present data effectively.
+      I’m eager to build my career in environmental management, research, and data-driven decision-making for a sustainable future. 🌱
+    </p>
+  </section>
+
+
+  <!-- Skills -->
+  <section id="skills" class="max-w-3xl mx-auto bg-white shadow-lg rounded-2xl p-8 mb-10">
+    <h2 class="text-2xl font-semibold text-emerald-700 mb-6">Skills</h2>
+    <ul class="grid grid-cols-2 gap-3 text-gray-700">
+      <li>🌍 ArcGIS</li>
+      <li>📊 SPSS</li>
+      <li>📝 MS Word</li>
+      <li>📽️ PowerPoint</li>
+      <li>📈 Excel</li>
+    </ul>
+  </section>
+
+
+  <!-- Projects -->
+  <section id="projects" class="max-w-5xl mx-auto bg-white shadow-lg rounded-2xl p-8 mb-10">
+    <h2 class="text-2xl font-semibold text-emerald-700 mb-6">Projects</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-emerald-50 p-5 rounded-xl shadow hover:shadow-md transition-shadow">
+        <h3 class="font-semibold text-lg mb-2 text-emerald-700">Environmental Data Analysis</h3>
+        <p class="text-gray-700 text-sm mb-3">Analyzed environmental datasets using ArcGIS and SPSS to study land use and sustainability patterns.</p>
+        <a href="#" class="text-indigo-600 hover:underline text-sm">View Project</a>
+      </div>
+      <div class="bg-emerald-50 p-5 rounded-xl shadow hover:shadow-md transition-shadow">
+        <h3 class="font-semibold text-lg mb-2 text-emerald-700">GIS Mapping Project</h3>
+        <p class="text-gray-700 text-sm mb-3">Created detailed GIS maps for urban planning and resource management studies.</p>
+        <a href="#" class="text-indigo-600 hover:underline text-sm">View Project</a>
+      </div>
+      <div class="bg-emerald-50 p-5 rounded-xl shadow hover:shadow-md transition-shadow">
+        <h3 class="font-semibold text-lg mb-2 text-emerald-700">Research Report Presentation</h3>
+        <p class="text-gray-700 text-sm mb-3">Compiled and presented research findings using MS Word and PowerPoint for academic assessment.</p>
+        <a href="#" class="text-indigo-600 hover:underline text-sm">View Project</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-3xl mx-auto bg-white shadow-lg rounded-2xl p-8 mb-20 text-center">
+    <h2 class="text-2xl font-semibold text-emerald-700 mb-4">Contact</h2>
+    <p class="text-gray-700 mb-4">Feel free to reach out to me for collaboration or academic discussions.</p>
+    <a href="mailto:afrozak716@gmail.com" class="text-emerald-600 font-medium underline">afrozak716@gmail.com</a>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-sm text-gray-600 border-t border-emerald-200">
+    <div class="flex justify-center gap-6 mb-2">
+      <a href="https://www.linkedin.com/" target="_blank" class="text-blue-700 hover:text-blue-800 text-xl"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/" target="_blank" class="text-gray-800 hover:text-gray-900 text-xl"><i class="fab fa-github"></i></a>
+    </div>
+    © 2025 Mst. Afroza Khatun | Environmental Science & Geography
+  </footer>
+
+
+</body>
+</html>
